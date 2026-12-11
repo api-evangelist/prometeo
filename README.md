@@ -103,6 +103,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Prometeo Agentic Access](https://apis.io/agentic-access/prometeo/prometeo-agentic-access/)
 
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [AccountsResponse](https://apis.io/schemas/prometeo/prometeo-accounts-response/)
+- [LoginRequest](https://apis.io/schemas/prometeo/prometeo-login-request/)
+- [LoginResponse](https://apis.io/schemas/prometeo/prometeo-login-response/)
+- [MovementsResponse](https://apis.io/schemas/prometeo/prometeo-movements-response/)
+- [TransferPreprocessRequest](https://apis.io/schemas/prometeo/prometeo-transfer-preprocess-request/)
+- [ValidateAccountRequest](https://apis.io/schemas/prometeo/prometeo-validate-account-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Prometeo Context](https://apis.io/jsonld/prometeo/prometeo-context/)
+
 #### Collections (10)
 
 Postman and Open Collection request collections.
@@ -123,6 +140,12 @@ Postman and Open Collection request collections.
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Prometeo Openapi Overlay](https://apis.io/overlays/prometeo/prometeo-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Prometeo API Rules](https://apis.io/rules/prometeo/prometeo-rules/)
 
 #### Security (4)
 
@@ -159,27 +182,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://docs.prometeoapi.com)
 - [Getting started](https://docs.prometeoapi.com/docs/gu%C3%ADa-r%C3%A1pida)
 - [API reference](https://docs.prometeoapi.com/reference)
-- [Pricing](https://prometeoapi.com/en/pricing)
-- [Sign up](https://prometeoapi.com/accounts/create/)
 - [Blog](https://prometeoapi.com/en/blog)
 - [Terms of service](https://prometeoapi.com/en/legal/msa)
-- [Privacy policy](https://prometeoapi.com/en/legal/privacy-policy)
+- [Privacy policy](https://prometeoapi.com/en/legal/privacy-notice-mexico)
 - [GitHub](https://github.com/prometeoapi)
 
 ## API Evangelist rating
 
-**Kin Score 45.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 51.9 |
-| Contract governance | 18.2 |
-| Operational transparency | 26.3 |
-| Developer ergonomics | 64.9 |
-| Access clarity | 31.6 |
+| Contract quality | 52.0 |
+| Contract governance | 31.8 |
+| Operational transparency | 26.2 |
+| Developer ergonomics | 62.5 |
+| Access clarity | 38.3 |
 
-**Agent readiness 30.5** — agent-ready
+**Agent readiness 37.1** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -189,10 +210,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -204,6 +225,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 25.2** — Banking & Open Finance
 
